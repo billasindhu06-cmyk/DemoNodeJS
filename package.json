@@ -1,0 +1,21 @@
+{
+  "name": "demonodejs",
+  "version": "1.0.0",
+  "description": "A demo NodeJS Project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/billasindhu06-cmyk/DemoNodeJS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/billasindhu06-cmyk/DemoNodeJS/issues"
+  },
+  "homepage": "https://github.com/billasindhu06-cmyk/DemoNodeJS#readme"
+}
